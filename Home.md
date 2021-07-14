@@ -2,5 +2,5 @@ hi welcome to the wiki
 
 how are you
 
-this is where you [insert description again here]
+this is where you look at [insert description again here]
 have fun
