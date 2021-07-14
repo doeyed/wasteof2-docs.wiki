@@ -1,0 +1,19 @@
+Gets a post.
+
+`GET /posts/60c4d33f1ea77fed94251ab7`
+
+Gets all of the comments of a post per page.
+
+`GET /posts/60c4d33f1ea77fed94251ab7/comments?page=1`
+
+Gets all of the replies of a comment per page.
+
+`GET /comments/60c4d33f1ea77fed94251ab7/replies?page=1`
+
+Forgot again.
+
+`GET /posts`
+
+Makes a new post with any text you input.
+
+`POST /posts`
