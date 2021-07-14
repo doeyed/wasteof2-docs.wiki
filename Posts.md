@@ -17,3 +17,7 @@ Forgot again.
 Makes a new post with any text you input.
 
 `POST /posts`
+
+Deletes any post of yours.
+
+`DELETE /posts/60c4d33f1ea77fed94251ab7`
