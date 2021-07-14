@@ -34,6 +34,6 @@ Sets a new username for your account. As long as it's not taken.
 
 `PUT /users/jeffalo/name`
 
-This is an endpoint that I forgot what it does lol.
+Creates a new user. REQUIRES FIXING!!
 
 `POST /users`
