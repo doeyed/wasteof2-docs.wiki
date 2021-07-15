@@ -30,10 +30,14 @@ Set a bio. Could've done a `/users/bio` though, but oh well.
 
 `PUT /users/jeffalo/bio`
 
-Sets a new username for your account. As long as it's not taken.
+Sets a new username for you. As long as it's not taken.
 
 `PUT /users/jeffalo/name`
 
 Creates a new user.
 
 `POST /users`
+
+Sets a new profile picture. Must be an image!
+
+`PUT /users/jeffalo/picture`
