@@ -33,3 +33,11 @@ Enables/Disables the Password authentication method
 Hides the recovery message at the top of the page
 
 `POST /settings/hide-recovery-message`
+
+Removes the recovery email you set
+
+`DELETE /settings/email`
+
+Sets a recovery email for your account and if you already have one set, changes it instead
+
+`PUT /settings/email`
