@@ -41,3 +41,7 @@ Removes the recovery email you set
 Sets a recovery email for your account and if you already have one set, changes it instead
 
 `PUT /settings/email`
+
+Sends a email to reset a user's password
+
+`POST /settings/password-reset`
