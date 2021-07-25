@@ -29,3 +29,7 @@ Enables/Disables the Google authentication method
 Enables/Disables the Password authentication method
 
 `POST /settings/auth/password/enable` - `POST /settings/auth/password/disable`
+
+Hides the recovery message at the top of the page
+
+`POST /settings/hide-recovery-message`
