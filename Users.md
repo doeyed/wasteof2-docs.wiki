@@ -22,6 +22,10 @@ Gets a user's posts per page.
 
 `GET /users/jeffalo/posts?page=1`
 
+Gets the name of an user?
+
+`GET /users/jeffalo/name`
+
 Follow a user.
 
 `POST /users/jeffalo/followers`
