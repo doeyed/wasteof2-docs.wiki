@@ -26,6 +26,10 @@ Gets the name of an user?
 
 `GET /users/jeffalo/name`
 
+Gets the feed of an user
+
+`GET /users/jeffalo/following/posts`
+
 Follow a user.
 
 `POST /users/jeffalo/followers`
