@@ -25,3 +25,11 @@ Deletes any post of yours.
 Deletes any comment of a post of yours.
 
 `DELETE /comments/60c4d33f1ea77fed94251ab7/`
+
+Pins any post of yours (both of these both make an OPTIONS request first)
+
+`POST /posts/60c4d33f1ea77fed94251ab7/pin`
+
+Unpins any post of yours
+
+`POST /posts/60c4d33f1ea77fed94251ab7/unpin`
