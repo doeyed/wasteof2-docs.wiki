@@ -35,4 +35,5 @@ Unpins any post of yours
 Reports any post on wasteof (gets reported)
 
 `POST /posts/612b7b3f1148ae87a61ab063/report`
+
 `BODY {type: "none", reason: "reasoning on why you fondly find this post so horrendous that you had to report it so the admins could take care of it."}`
