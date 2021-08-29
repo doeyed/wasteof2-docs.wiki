@@ -1,3 +1,5 @@
+# jeffalo is legit stream sniping smh
+
 Gets a post.
 
 `GET /posts/60c4d33f1ea77fed94251ab7`
@@ -22,10 +24,15 @@ Deletes any comment of a post of yours.
 
 `DELETE /comments/60c4d33f1ea77fed94251ab7/`
 
-Pins any post of yours (both of these both make an OPTIONS request first)
+Pins any post of yours
 
 `POST /posts/60c4d33f1ea77fed94251ab7/pin`
 
 Unpins any post of yours
 
 `POST /posts/60c4d33f1ea77fed94251ab7/unpin`
+
+Reports any post on wasteof (gets reported)
+
+`POST /posts/612b7b3f1148ae87a61ab063/report`
+`BODY {type: "none", reason: "reasoning on why you fondly find this post so horrendous that you had to report it so the admins could take care of it."}`
