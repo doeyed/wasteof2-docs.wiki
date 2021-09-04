@@ -41,3 +41,7 @@ Reports any post on wasteof (gets reported)
 Loves / Unloves any post on wasteof
 
 `POST /posts/612b7b3f1148ae87a61ab063/love`
+
+See if an user loved a post or not
+
+`GET /posts/612b7b3f1148ae87a61ab063/loves/jeffalo`
