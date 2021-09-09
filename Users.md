@@ -2,11 +2,11 @@ Get user's profile and information
 
 `GET /users/jeffalo`
 
-Get user's followers. You can probably do a .length on the followers array to get the count.
+Get user's followers. ~~You can probably do a .length on the followers array to get the count.~~ (EDIT: just use `/users/jeffalo` and get the `stats.followers` lol
 
 `GET /users/jeffalo/followers`
 
-Get the users that a certain user is following. Same like the endpoint above to get the count but on the following array.
+Get the users that a certain user is following. ~~Same like the endpoint above to get the count but on the following array.~~ (EDIT: same thing above but for `stats.following` lol)
 
 `GET /users/jeffalo/following`
 
