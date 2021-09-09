@@ -18,6 +18,10 @@ Gets a user's profile picture.
 
 `GET /users/jeffalo/picture`
 
+Gets a user's banner. (Shows blank if no banner set)
+
+`GET /users/wasteof.money/banner`
+
 Gets a user's posts per page.
 
 `GET /users/jeffalo/posts?page=1`
