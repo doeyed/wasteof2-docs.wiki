@@ -12,7 +12,7 @@ Gets all of the replies of a comment per page.
 
 `GET /comments/60c4d33f1ea77fed94251ab7/replies?page=1`
 
-Makes a new post with any text you input. (NOTE: You have to put your token in the `authorization` header or it won't make a post as you. And also, if you put in anything besides the strong, em, b, i, u, s, p, a, code, blockquote, or/and pre HTML tags, it's removed both by the server and the frontend.
+Makes a new post with any text you input. (NOTE: You have to put your token in the `authorization` header or it won't make a post as you. And also, if you put in anything besides the strong, em, b, i, u, s, p, a, mark, code, blockquote, or/and pre HTML tags, it's removed both by the server and the frontend.) (You can repost now using the `repost` parameter of your body JSON)
 
 `POST /posts`
 
