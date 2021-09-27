@@ -20,7 +20,7 @@ Edits a post. Requires token in `Authorization` header.
 
 `PUT /posts/60c4d33f1ea77fed94251ab7`
 
-`{post: "new content string"}`
+`BODY {post: "new content string"}`
 
 Deletes any post of yours.
 
