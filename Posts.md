@@ -16,6 +16,12 @@ Makes a new post with any text you input. (NOTE: You have to put your token in t
 
 `POST /posts`
 
+Edits a post. Requires token in `Authorization` header.
+
+`PUT /posts/60c4d33f1ea77fed94251ab7`
+
+`{post: "new content string"}`
+
 Deletes any post of yours.
 
 `DELETE /posts/60c4d33f1ea77fed94251ab7`
