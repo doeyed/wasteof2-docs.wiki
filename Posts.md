@@ -1,5 +1,3 @@
-# jeffalo is legit stream sniping smh
-
 Gets a post.
 
 `GET /posts/60c4d33f1ea77fed94251ab7`
