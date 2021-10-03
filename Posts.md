@@ -12,7 +12,11 @@ Gets all of the replies of a comment per page.
 
 `GET /comments/60c4d33f1ea77fed94251ab7/replies?page=1`
 
-Makes a new post with any text you input. (NOTE: You have to put your token in the `authorization` header or it won't make a post as you. And also, if you put in anything besides the strong, em, b, i, u, s, p, a, mark, code, blockquote, pre and/or img HTML tags, it's removed both by the server and the frontend. The only URLS that are supported for images are (https://api.wasteof.money & https://u.cubeupload.com) or else the src tag is removed by jeffalo's cringe dompurify script. also you can repost now using the `repost` parameter of your body JSON)
+Makes a new post with any text you input.
+
+Requirements:
+- post should only contain `["p", "b", "strong", "i", "em", "u", "s", "li", "ul", "ol", "mark", "code", "blockquote", "pre", "img", "#text"]`
+- image src should only be from `["api.wasteof.money", "u.cubeupload.com", "i.ibb.co"]`
 
 `POST /posts`
 
